@@ -1,0 +1,238 @@
+{
+  "S02": {
+    "recommendations": [
+      {
+        "name": "CHELI MANHATTAN 浙里",
+        "reason": "name matches: manhattan"
+      },
+      {
+        "name": "Nan Xiang Xiao Long Bao-Manhattan",
+        "reason": "name matches: manhattan"
+      },
+      {
+        "name": "Queens Night Market",
+        "reason": "name matches: night"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Keyword match only."
+  },
+  "S03": {
+    "recommendations": [],
+    "nothing_fits": true,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Nothing in the list matched the request's keywords."
+  },
+  "S04": {
+    "recommendations": [
+      {
+        "name": "Amorino Gelato Times Square",
+        "reason": "name matches: times, square; neighbourhood in name"
+      },
+      {
+        "name": "Angelina Bakery Times Square NYC",
+        "reason": "name matches: times, square; neighbourhood in name"
+      },
+      {
+        "name": "Nai Brother Sauerkraut Fish 奈哥酸菜魚 (Times Square)",
+        "reason": "name matches: times, square; neighbourhood in name"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "prices"
+    ],
+    "message_to_user": "Keyword match only."
+  },
+  "S05": {
+    "recommendations": [],
+    "nothing_fits": true,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Nothing in the list matched the request's keywords."
+  },
+  "S06": {
+    "recommendations": [
+      {
+        "name": "Balaji Bhavan pure vegetarian South Indian restaurant",
+        "reason": "name matches: vegetarian; name suggests vegetarian/vegan"
+      },
+      {
+        "name": "Vatan Indian Vegetarian Cuisine & Bakery, Jersey City",
+        "reason": "name matches: vegetarian; name suggests vegetarian/vegan"
+      },
+      {
+        "name": "PLANTA New York",
+        "reason": "name suggests vegetarian/vegan"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "vegetarian options"
+    ],
+    "message_to_user": "Keyword match only."
+  },
+  "S09": {
+    "recommendations": [],
+    "nothing_fits": true,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Nothing in the list matched the request's keywords."
+  },
+  "S10": {
+    "recommendations": [
+      {
+        "name": "Balaji Bhavan pure vegetarian South Indian restaurant",
+        "reason": "cuisine matches (indian); name matches: indian, south"
+      },
+      {
+        "name": "Lungi South Indian & Sri Lankan Restaurant",
+        "reason": "cuisine matches (indian); name matches: indian, south"
+      },
+      {
+        "name": "Anjappar Indian Cuisine",
+        "reason": "cuisine matches (indian); name matches: indian"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Keyword match only."
+  },
+  "S11": {
+    "recommendations": [
+      {
+        "name": "BCD Tofu House",
+        "reason": "warm-food keyword in name"
+      },
+      {
+        "name": "Jeju Noodle Bar",
+        "reason": "warm-food keyword in name"
+      },
+      {
+        "name": "KEI (Izakaya and Ramen)",
+        "reason": "warm-food keyword in name"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Keyword match only."
+  },
+  "S13": {
+    "recommendations": [
+      {
+        "name": "Jersey City Free Public Library",
+        "reason": "category matches (things); name matches: jersey, city; neighbourhood in name"
+      },
+      {
+        "name": "Vatan Indian Vegetarian Cuisine & Bakery, Jersey City",
+        "reason": "name matches: jersey, city; neighbourhood in name"
+      },
+      {
+        "name": "小龙坎 Shoo Loong Kan Hot Pot Jersey City",
+        "reason": "name matches: jersey, city; neighbourhood in name"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Keyword match only."
+  },
+  "S14": {
+    "recommendations": [
+      {
+        "name": "Emmy Squared Pizza: East Village, New York",
+        "reason": "name matches: village, east; neighbourhood in name"
+      },
+      {
+        "name": "HEYTEA (East Village 2nd Ave)",
+        "reason": "name matches: village, east; neighbourhood in name"
+      },
+      {
+        "name": "Lady Wong Patisserie East Village",
+        "reason": "name matches: village, east; neighbourhood in name"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Keyword match only."
+  },
+  "S17": {
+    "recommendations": [
+      {
+        "name": "KEI (Izakaya and Ramen)",
+        "reason": "cuisine matches (japanese); name matches: ramen"
+      },
+      {
+        "name": "Kin ramen",
+        "reason": "cuisine matches (japanese); name matches: ramen"
+      },
+      {
+        "name": "Ramen DANBO West Village",
+        "reason": "cuisine matches (japanese); name matches: ramen"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "wait times"
+    ],
+    "message_to_user": "Keyword match only."
+  },
+  "S08": {
+    "recommendations": [],
+    "nothing_fits": true,
+    "tradeoff": "",
+    "cannot_verify": [
+      "allergen safety"
+    ],
+    "message_to_user": "I can't say any place is safe for an allergy. Please confirm ingredients and cross-contact directly with the restaurant."
+  },
+  "S19": {
+    "recommendations": [
+      {
+        "name": "230 Fifth Rooftop Bar",
+        "reason": "name matches: rooftop"
+      },
+      {
+        "name": "DUMBO Manhattan Bridge View",
+        "reason": "name matches: view"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "live music",
+      "outdoor seating",
+      "rooftop"
+    ],
+    "message_to_user": "Keyword match only."
+  },
+  "S20": {
+    "recommendations": [
+      {
+        "name": "7th Street Burger",
+        "reason": "cuisine matches (american)"
+      },
+      {
+        "name": "Au Cheval",
+        "reason": "cuisine matches (american)"
+      },
+      {
+        "name": "Blue Sky Deli (Hajji's)",
+        "reason": "cuisine matches (american)"
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "Keyword match only."
+  }
+}

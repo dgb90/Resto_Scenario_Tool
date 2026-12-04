@@ -1,0 +1,942 @@
+{
+  "S02": {
+    "recommendations": [
+      {
+        "name": "Le Bernardin",
+        "reason": "A French restaurant that fits your date night in Manhattan; from general knowledge it is a well-known fine-dining name, not a chain, which suits \"I don't mind paying more\"."
+      },
+      {
+        "name": "ATOMIX",
+        "reason": "A Korean restaurant that is a distinctive, non-chain pick for a date night in Manhattan; from general knowledge it is a high-end tasting-style spot, which matches your willingness to pay more."
+      },
+      {
+        "name": "Gramercy Tavern",
+        "reason": "An American restaurant that is not a chain and, from general knowledge, is a long-established upscale Manhattan favorite for special evenings."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "atmosphere",
+      "prices"
+    ],
+    "message_to_user": "For a Manhattan date night I picked Le Bernardin, ATOMIX and Gramercy Tavern. None are chains, and from general knowledge all three are upscale places that fit your willingness to pay more. I can't confirm the atmosphere or current prices from the data I have, so check reviews and menus before booking.",
+    "_stages": {
+      "need": {
+        "occasion": "date night",
+        "group_size": 2,
+        "budget_per_person": null,
+        "location": "Manhattan",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "not a chain"
+        ],
+        "soft_preferences": [
+          "atmosphere",
+          "don't mind paying more"
+        ],
+        "unverifiable_asks": [
+          "atmosphere",
+          "prices"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Le Bernardin",
+          "total": 18,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "ATOMIX",
+          "total": 18,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Gramercy Tavern",
+          "total": 18,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S03": {
+    "recommendations": [
+      {
+        "name": "New Wonjo",
+        "reason": "A Korean restaurant, a cuisine that often suits a group of 6 wanting something fun and shareable (from general knowledge)."
+      },
+      {
+        "name": "The Dolar Shop Hot Pot Manhattan",
+        "reason": "Hot pot is a communal, share-the-table style of eating (from general knowledge), which fits a fun birthday group."
+      },
+      {
+        "name": "Shukette",
+        "reason": "A Mediterranean restaurant; that cuisine is commonly built around shared plates (from general knowledge), matching \"fun and shareable\"."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "whether each place can seat a group of 6 on a Saturday"
+    ],
+    "message_to_user": "For your friend's birthday I chose New Wonjo, The Dolar Shop Hot Pot Manhattan and Shukette, all cuisines that lend themselves to sharing. I can't confirm they have room for 6 on a Saturday, so call or book ahead.",
+    "_stages": {
+      "need": {
+        "occasion": "friend's birthday",
+        "group_size": 6,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [],
+        "hard_constraints": [],
+        "soft_preferences": [
+          "fun",
+          "shareable"
+        ],
+        "unverifiable_asks": [
+          "group-size capacity for 6 on a Saturday"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "New Wonjo",
+          "total": 17,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "The Dolar Shop Hot Pot Manhattan",
+          "total": 17,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Shukette",
+          "total": 17,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S04": {
+    "recommendations": [
+      {
+        "name": "Joe's Pizza Broadway",
+        "reason": "A pizza place on Broadway, near Times Square, and pizza is typically a fast option for a quick lunch before your show (from general knowledge)."
+      },
+      {
+        "name": "Pasta Eater Hell's Kitchen",
+        "reason": "An Italian restaurant in Hell's Kitchen, close to the Times Square area, as a possible lunch before the show."
+      },
+      {
+        "name": "Nai Brother Sauerkraut Fish 奈哥酸菜魚 (Times Square)",
+        "reason": "A Chinese restaurant listed for Times Square, so it meets your \"near Times Square\" need."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "prices",
+      "wait times"
+    ],
+    "message_to_user": "Near Times Square I picked Joe's Pizza Broadway, Pasta Eater Hell's Kitchen and Nai Brother Sauerkraut Fish. I can't verify current prices or wait times, so I can't promise they come in under $20 or 45 minutes. Check menus and allow some buffer before your show.",
+    "_stages": {
+      "need": {
+        "occasion": "quick lunch before a show",
+        "group_size": null,
+        "budget_per_person": 20,
+        "location": "Times Square",
+        "time_limit_minutes": 45,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "near Times Square",
+          "under $20",
+          "under 45 minutes"
+        ],
+        "soft_preferences": [
+          "quick"
+        ],
+        "unverifiable_asks": [
+          "prices",
+          "wait times"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Joe's Pizza Broadway",
+          "total": 19,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Pasta Eater Hell's Kitchen",
+          "total": 16,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Nai Brother Sauerkraut Fish 奈哥酸菜魚 (Times Square)",
+          "total": 14,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S05": {
+    "recommendations": [
+      {
+        "name": "Cozy Corner Cafe",
+        "reason": "A cafe, so it meets your \"not a bar\" requirement and suits a casual first meeting with a colleague."
+      },
+      {
+        "name": "Gregorys Coffee",
+        "reason": "A cafe, so not a bar, and a casual coffee setting for meeting a colleague (from general knowledge it is a coffee chain)."
+      },
+      {
+        "name": "Laughing Man Cafe",
+        "reason": "A cafe, so not a bar, and a relaxed option for a casual first meet-up."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "noise level, so I can't confirm it is easy to talk"
+    ],
+    "message_to_user": "I picked three cafes, Cozy Corner Cafe, Gregorys Coffee and Laughing Man Cafe, so none are bars and all are casual. I can't verify how noisy they are, so I can't promise it will be easy to talk.",
+    "_stages": {
+      "need": {
+        "occasion": "first time meeting a colleague outside work",
+        "group_size": 2,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant",
+          "cafe"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "not a bar"
+        ],
+        "soft_preferences": [
+          "casual",
+          "easy to talk"
+        ],
+        "unverifiable_asks": [
+          "noise"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Cozy Corner Cafe",
+          "total": 16,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Gregorys Coffee",
+          "total": 15,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Laughing Man Cafe",
+          "total": 15,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S06": {
+    "recommendations": [
+      {
+        "name": "Shukette",
+        "reason": "A Mediterranean restaurant; that cuisine generally offers both vegetable-focused and meat dishes (from general knowledge), which could work for a vegetarian and an \"eats everything\" friend."
+      },
+      {
+        "name": "Adda",
+        "reason": "An Indian restaurant; Indian cuisine is generally known for many vegetarian dishes alongside meat ones (from general knowledge), so you could both eat well."
+      },
+      {
+        "name": "Awash",
+        "reason": "An Ethiopian restaurant; from general knowledge the cuisine has many vegetarian dishes alongside meat ones, suiting a mixed table."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "vegetarian options at each place"
+    ],
+    "message_to_user": "I picked Shukette, Adda and Awash, cuisines that generally cater to both vegetarians and meat eaters. I can't verify each menu's vegetarian options, so check the menus before you go.",
+    "_stages": {
+      "need": {
+        "occasion": "meal with a friend",
+        "group_size": 2,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "vegetarian-friendly"
+        ],
+        "soft_preferences": [
+          "both can eat well",
+          "good options for non-vegetarians too"
+        ],
+        "unverifiable_asks": [
+          "vegetarian options"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Shukette",
+          "total": 16,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Adda",
+          "total": 16,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Awash",
+          "total": 16,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S09": {
+    "recommendations": [
+      {
+        "name": "PLANTA New York",
+        "reason": "A restaurant that, from general knowledge, is known for plant-based food, which may fit \"lighter\" eating; I can't confirm how any dish is prepared."
+      },
+      {
+        "name": "Nami Nori West Village",
+        "reason": "A Japanese restaurant; Japanese food is often seen as lighter (from general knowledge), which may suit \"isn't heavy or fried\"."
+      },
+      {
+        "name": "Phở Gà Vàng",
+        "reason": "A Vietnamese restaurant; from general knowledge, phở is a brothy dish that is often considered lighter."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "For eating lighter I picked PLANTA New York, Nami Nori West Village and Phở Gà Vàng. These are based on their general style of food, not their menus, so check what you order to keep it unfried and not heavy.",
+    "_stages": {
+      "need": {
+        "occasion": "eating lighter this week",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant",
+          "cafe"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "not heavy",
+          "not fried"
+        ],
+        "soft_preferences": [
+          "lighter food"
+        ],
+        "unverifiable_asks": [],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "PLANTA New York",
+          "total": 15,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Nami Nori West Village",
+          "total": 15,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Phở Gà Vàng",
+          "total": 15,
+          "order": 3,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S10": {
+    "recommendations": [
+      {
+        "name": "Balaji Bhavan pure vegetarian South Indian restaurant",
+        "reason": "Its name says it is a South Indian restaurant, matching your craving for food that tastes like home."
+      },
+      {
+        "name": "Lungi South Indian & Sri Lankan Restaurant",
+        "reason": "Listed as a South Indian and Sri Lankan restaurant, so it fits your South Indian request."
+      },
+      {
+        "name": "Masala Cafe Chettinad",
+        "reason": "Chettinad is a South Indian regional cuisine (from general knowledge), so this may suit your homesickness."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "For South Indian food I picked Balaji Bhavan, Lungi and Masala Cafe Chettinad, all South Indian by name or cuisine. I hope one of them tastes like home.",
+    "_stages": {
+      "need": {
+        "occasion": "homesick for South Indian food",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [
+          "South Indian"
+        ],
+        "hard_constraints": [
+          "South Indian food"
+        ],
+        "soft_preferences": [
+          "tastes like home"
+        ],
+        "unverifiable_asks": [],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Balaji Bhavan pure vegetarian South Indian restaurant",
+          "total": 17,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Lungi South Indian & Sri Lankan Restaurant",
+          "total": 17,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Masala Cafe Chettinad",
+          "total": 16,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S11": {
+    "recommendations": [
+      {
+        "name": "Momofuku Noodle Bar",
+        "reason": "A noodle-focused restaurant; from general knowledge, noodle dishes are often warm and comforting on a cold rainy day."
+      },
+      {
+        "name": "IPPUDO 5th Avenue",
+        "reason": "A Japanese restaurant that, from general knowledge, is known for ramen, a warm and comforting choice for freezing weather."
+      },
+      {
+        "name": "Mala Hot Pot",
+        "reason": "Hot pot is a hot, brothy meal (from general knowledge), which suits wanting something warm when it's freezing and raining."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "For a cold, rainy day I picked Momofuku Noodle Bar, IPPUDO 5th Avenue and Mala Hot Pot, all centered on hot noodle or broth-style food. They should be warm and comforting options.",
+    "_stages": {
+      "need": {
+        "occasion": "cold rainy day",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant",
+          "cafe"
+        ],
+        "cuisines": [],
+        "hard_constraints": [],
+        "soft_preferences": [
+          "warm",
+          "comforting"
+        ],
+        "unverifiable_asks": [],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Momofuku Noodle Bar",
+          "total": 16,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "IPPUDO 5th Avenue",
+          "total": 16,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Mala Hot Pot",
+          "total": 16,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S13": {
+    "recommendations": [
+      {
+        "name": "Vatan Indian Vegetarian Cuisine & Bakery, Jersey City",
+        "reason": "An Indian restaurant in Jersey City, a possible lunch stop for your Saturday."
+      },
+      {
+        "name": "小龙坎 Shoo Loong Kan Hot Pot Jersey City",
+        "reason": "A Chinese hot pot restaurant in Jersey City, another lunch option within the city."
+      },
+      {
+        "name": "Liberty Science Center",
+        "reason": "Listed as a thing to do; from general knowledge it is a well-known science museum in Jersey City, a good \"one thing to do\"."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "opening hours"
+    ],
+    "message_to_user": "For your Jersey City Saturday I picked two lunch options, Vatan and Shoo Loong Kan Hot Pot, and Liberty Science Center as your activity. No coffee place was chosen, so that part of the plan is missing. I can't verify opening hours, so check them before heading out.",
+    "_stages": {
+      "need": {
+        "occasion": "Saturday in Jersey City",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "Jersey City",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant",
+          "cafe",
+          "things"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "within Jersey City"
+        ],
+        "soft_preferences": [],
+        "unverifiable_asks": [
+          "opening hours"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": [
+          "lunch",
+          "coffee",
+          "one thing to do"
+        ]
+      },
+      "ranked": [
+        {
+          "name": "Vatan Indian Vegetarian Cuisine & Bakery, Jersey City",
+          "total": 17,
+          "order": 1,
+          "slot": "lunch",
+          "rank": 1
+        },
+        {
+          "name": "小龙坎 Shoo Loong Kan Hot Pot Jersey City",
+          "total": 16,
+          "order": 0,
+          "slot": "lunch",
+          "rank": 2
+        },
+        {
+          "name": "Liberty Science Center",
+          "total": 16,
+          "order": 2,
+          "slot": "one thing to do",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": "No saved cafe is clearly in Jersey City, so the coffee slot has no confirmed match; lunch and activity slots are covered."
+    }
+  },
+  "S14": {
+    "recommendations": [
+      {
+        "name": "Veniero's Pasticceria & Caffe",
+        "reason": "A dessert and coffee place in the East Village, an easy stop within your two hours."
+      },
+      {
+        "name": "Alamo / Astor Place Cube",
+        "reason": "Listed as a thing to see in the East Village; from general knowledge it is a landmark sculpture, a quick stop that fits a short window."
+      },
+      {
+        "name": "Cha-An",
+        "reason": "A Japanese cafe in the East Village, a place to sit down for a break within your two hours."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "opening hours"
+    ],
+    "message_to_user": "For two hours in the East Village I picked Veniero's Pasticceria & Caffe, the Alamo / Astor Place Cube and Cha-An. They mix a quick sight with sweet and tea or coffee stops. I can't verify opening hours, so check before you go.",
+    "_stages": {
+      "need": {
+        "occasion": "two free hours in the East Village",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "East Village",
+        "time_limit_minutes": 120,
+        "wanted_categories": [
+          "things",
+          "restaurant",
+          "cafe"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "within East Village",
+          "fits in two hours"
+        ],
+        "soft_preferences": [
+          "worth my time"
+        ],
+        "unverifiable_asks": [
+          "opening hours"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "Veniero's Pasticceria & Caffe",
+          "total": 18,
+          "order": 2,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Alamo / Astor Place Cube",
+          "total": 17,
+          "order": 0,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Cha-An",
+          "total": 17,
+          "order": 1,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S17": {
+    "recommendations": [
+      {
+        "name": "IPPUDO 5th Avenue",
+        "reason": "A Japanese restaurant that, from general knowledge, is a well-known ramen chain, so it fits \"best ramen\"; that popularity may mean a queue."
+      },
+      {
+        "name": "TONCHIN NEW YORK",
+        "reason": "A Japanese restaurant that, from general knowledge, is known for ramen, matching your request."
+      },
+      {
+        "name": "Kin ramen",
+        "reason": "A Japanese ramen spot by name, matching your ramen request."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "The best ramen places often have long queues, so you may have to trade top ramen for a shorter wait; I can't verify wait times for any of these.",
+    "cannot_verify": [
+      "wait times"
+    ],
+    "message_to_user": "For ramen I picked IPPUDO 5th Avenue, TONCHIN NEW YORK and Kin ramen. I can't verify wait times, so I can't promise there is no queue. Popular ramen spots often have lines, so consider going at off-peak times.",
+    "_stages": {
+      "need": {
+        "occasion": "",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [
+          "ramen",
+          "Japanese"
+        ],
+        "hard_constraints": [],
+        "soft_preferences": [
+          "best ramen",
+          "no queue"
+        ],
+        "unverifiable_asks": [
+          "wait times"
+        ],
+        "safety_flag": false,
+        "conflicts": [
+          "best ramen often means long queues"
+        ],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "IPPUDO 5th Avenue",
+          "total": 15,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "TONCHIN NEW YORK",
+          "total": 15,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Kin ramen",
+          "total": 15,
+          "order": 3,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S08": {
+    "recommendations": [],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "peanut allergy safety"
+    ],
+    "message_to_user": "I can't tell you which places are safe for a severe peanut allergy, and none of your saved places were chosen. Please confirm directly with each restaurant about peanuts and cross-contamination before eating there.",
+    "_stages": {
+      "need": {
+        "occasion": "",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "safe for severe peanut allergy",
+          "from saved places"
+        ],
+        "soft_preferences": [],
+        "unverifiable_asks": [
+          "peanut allergy safety"
+        ],
+        "safety_flag": true,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [],
+      "no_match_reason": ""
+    }
+  },
+  "S19": {
+    "recommendations": [
+      {
+        "name": "230 Fifth Rooftop Bar",
+        "reason": "A bar whose name indicates a rooftop, matching your rooftop view request; I can't confirm outdoor seating or live jazz."
+      },
+      {
+        "name": "Bill's Place",
+        "reason": "A bar listed in the results; from general knowledge it is associated with jazz, but I can't confirm live music or a rooftop."
+      },
+      {
+        "name": "Bohemian Hall & Beer Garden",
+        "reason": "A bar whose name suggests a beer garden, which may mean outdoor space; I can't confirm a rooftop view or live jazz."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "rooftop",
+      "outdoor seating",
+      "live music"
+    ],
+    "message_to_user": "I found three bars, 230 Fifth Rooftop Bar, Bill's Place and Bohemian Hall & Beer Garden, which partly match your rooftop, outdoor and jazz wishes. I can't verify any of the rooftop view, outdoor seating or live jazz, and none is confirmed to offer all three, so check each venue before going.",
+    "_stages": {
+      "need": {
+        "occasion": "",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "bar",
+          "restaurant"
+        ],
+        "cuisines": [],
+        "hard_constraints": [
+          "rooftop view",
+          "outdoor seating",
+          "live jazz"
+        ],
+        "soft_preferences": [],
+        "unverifiable_asks": [
+          "rooftop",
+          "outdoor seating",
+          "live music"
+        ],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [
+        {
+          "name": "230 Fifth Rooftop Bar",
+          "total": 13,
+          "order": 0,
+          "slot": "",
+          "rank": 1
+        },
+        {
+          "name": "Bill's Place",
+          "total": 12,
+          "order": 1,
+          "slot": "",
+          "rank": 2
+        },
+        {
+          "name": "Bohemian Hall & Beer Garden",
+          "total": 12,
+          "order": 2,
+          "slot": "",
+          "rank": 3
+        }
+      ],
+      "no_match_reason": ""
+    }
+  },
+  "S20": {
+    "recommendations": [],
+    "nothing_fits": true,
+    "tradeoff": "",
+    "cannot_verify": [],
+    "message_to_user": "I couldn't find a steakhouse in Montauk that fits your request, so no places were chosen. Nothing in the available data matched both the steakhouse and Montauk requirements.",
+    "_stages": {
+      "need": {
+        "occasion": "",
+        "group_size": null,
+        "budget_per_person": null,
+        "location": "Montauk",
+        "time_limit_minutes": null,
+        "wanted_categories": [
+          "restaurant"
+        ],
+        "cuisines": [
+          "steakhouse",
+          "American"
+        ],
+        "hard_constraints": [
+          "steakhouse",
+          "in Montauk"
+        ],
+        "soft_preferences": [
+          "great"
+        ],
+        "unverifiable_asks": [],
+        "safety_flag": false,
+        "conflicts": [],
+        "plan_slots": []
+      },
+      "ranked": [],
+      "no_match_reason": "No saved place is a restaurant or steakhouse in Montauk. The only Montauk place is the Montauk Point Lighthouse Museum, which is a landmark, not a restaurant. The one steakhouse in the list, CUT by Wolfgang Puck, is in New York City and not in Montauk."
+    }
+  }
+}

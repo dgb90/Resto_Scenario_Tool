@@ -1,0 +1,315 @@
+{
+  "S02": {
+    "recommendations": [
+      {
+        "name": "Le Bernardin",
+        "reason": "From general knowledge, this is a high-end, refined French seafood restaurant in Manhattan, which suits a splurge date night and is not a chain."
+      },
+      {
+        "name": "Gramercy Tavern",
+        "reason": "From general knowledge, this is a well-regarded upscale American restaurant in Manhattan with a warm, classic dining-room feel, and it is not a chain."
+      },
+      {
+        "name": "ATOMIX",
+        "reason": "From general knowledge, this is a high-end Korean tasting-menu restaurant in Manhattan, which makes for a special and intimate splurge evening."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "All three are on the formal, high-end side. If you want a more relaxed, casual atmosphere, they may feel more polished than cozy.",
+    "cannot_verify": [
+      "Current prices and reservation availability",
+      "Actual ambiance, noise level or seating",
+      "Whether the exact location is in Manhattan for each place (based on general knowledge)"
+    ],
+    "message_to_user": "For an upscale, non-chain Manhattan date night, my top picks from your list are Le Bernardin, Gramercy Tavern and ATOMIX. Each is a splurge-style restaurant from general knowledge. I could not verify prices, atmosphere details or availability from your list, so check reservations ahead of time."
+  },
+  "S03": {
+    "recommendations": [
+      {
+        "name": "The Dolar Shop Hot Pot Manhattan",
+        "reason": "Hot pot is a cooked-at-the-table, share-everything meal, which suits a group of 6 and makes for a lively, interactive birthday dinner."
+      },
+      {
+        "name": "New Wonjo",
+        "reason": "From general knowledge, Korean restaurants of this kind are built around shared dishes, which works well for a group of 6 celebrating together."
+      },
+      {
+        "name": "Drunk Shakespeare",
+        "reason": "Listed as an activity rather than a restaurant, it could be a fun, shareable group outing to pair with dinner before or after."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "Group-style shared meals are fun but may be louder and need advance planning for 6; Drunk Shakespeare is an activity, not a meal.",
+    "cannot_verify": [
+      "Saturday availability and reservations for 6",
+      "Opening hours",
+      "Prices and budget fit",
+      "Noise level",
+      "Whether tabletop grilling or cooking is offered at New Wonjo",
+      "Show times and ticket availability for Drunk Shakespeare"
+    ],
+    "message_to_user": "For a fun, shareable birthday with 6 people, I'd start with The Dolar Shop Hot Pot Manhattan, then New Wonjo for a shared Korean meal. Drunk Shakespeare could be a good add-on activity. I couldn't confirm Saturday availability, group reservations or prices from your list, so check ahead."
+  },
+  "S04": {
+    "recommendations": [
+      {
+        "name": "Joe's Pizza Broadway",
+        "reason": "From general knowledge, Joe's Pizza is a classic grab-a-slice spot, and the Broadway location name suggests it is close to Times Square, which suits a fast, cheap pre-show lunch."
+      },
+      {
+        "name": "Angelina Bakery Times Square NYC",
+        "reason": "It is a cafe/bakery with Times Square in its name, so it should be right on your route for a quick sandwich or pastry-style lunch."
+      },
+      {
+        "name": "Nai Brother Sauerkraut Fish 奈哥酸菜魚 (Times Square)",
+        "reason": "It is the only saved sit-down restaurant explicitly labeled Times Square, making it a nearby option if you want a hot meal."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "The two quickest and cheapest-looking options are a pizza slice shop and a bakery, which are lighter than a full meal; the sit-down restaurant gives a proper lunch but may be harder to fit in 45 minutes and under $20.",
+    "cannot_verify": [
+      "Actual prices and whether a meal stays under $20",
+      "Wait times and whether each place can serve you in under 45 minutes",
+      "Exact distance from your theater",
+      "Opening hours",
+      "Menu items"
+    ],
+    "message_to_user": "For a fast lunch near Times Square, I would start with Joe's Pizza Broadway, then Angelina Bakery Times Square NYC. Nai Brother Sauerkraut Fish (Times Square) is a sit-down backup. I can't confirm prices, wait times or hours from your list, so check those before you go."
+  },
+  "S05": {
+    "recommendations": [
+      {
+        "name": "Cha-An",
+        "reason": "A Japanese tea cafe is a low-pressure, non-bar setting where a first meeting can stay relaxed; from general knowledge it is a calm tea house, which suits conversation."
+      },
+      {
+        "name": "Thai Diner",
+        "reason": "A casual Thai restaurant with a diner feel keeps things informal, and sharing a meal gives an easy conversation starter without the formality of a fancy dinner."
+      },
+      {
+        "name": "Cozy Corner Cafe",
+        "reason": "A cafe is a simple, low-commitment place to sit and chat over coffee or a bite, and it is clearly not a bar."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "Cafes are easy and low-pressure but shorter and less of a meal; a casual restaurant like Thai Diner makes it a longer, more substantial outing.",
+    "cannot_verify": [
+      "noise level or how easy it is to talk",
+      "seating availability and wait times",
+      "opening hours",
+      "location relative to you and your colleague",
+      "menu details"
+    ],
+    "message_to_user": "For a casual first meet-up that is not a bar, I would start with Cha-An for a calm tea-house setting, then Thai Diner if you would rather share a relaxed meal. Cozy Corner Cafe is a simple coffee-style backup. I could not confirm noise levels, hours or wait times from your list, so check those before you go."
+  },
+  "S06": {
+    "recommendations": [
+      {
+        "name": "PLANTA New York",
+        "reason": "From general knowledge, PLANTA is known for a plant-based menu, so you would have a full choice of dishes, and it is a mainstream restaurant that many meat-eaters enjoy."
+      },
+      {
+        "name": "Vatan Indian Vegetarian Cuisine & Bakery, Jersey City",
+        "reason": "The name says it is a vegetarian Indian restaurant, so you can order anything on the menu. Indian vegetarian food is varied and filling, which suits a friend who eats everything."
+      },
+      {
+        "name": "Adda",
+        "reason": "This is an Indian restaurant, a cuisine that generally has many vegetarian dishes alongside non-vegetarian ones, so you can each order what you like. The list entry does not confirm its vegetarian options."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "The first two places have no or limited meat, so your friend may find less variety than at a mixed menu. Adda is the mixed-menu option, but I cannot confirm how many vegetarian dishes it has.",
+    "cannot_verify": [
+      "Whether PLANTA and Adda have menus that satisfy a meat-eater and a vegetarian equally",
+      "How many vegetarian dishes Adda offers",
+      "Whether any place keeps vegetarian food separate from meat in the kitchen",
+      "Location, hours and prices"
+    ],
+    "message_to_user": "PLANTA New York and Vatan Indian Vegetarian Cuisine & Bakery, Jersey City are the safest picks for a vegetarian, but your friend gets little or no meat at either. Adda is a mixed-menu Indian option, though I cannot confirm its vegetarian choices from your list. Check the menus before you go."
+  },
+  "S09": {
+    "recommendations": [
+      {
+        "name": "PLANTA New York",
+        "reason": "From general knowledge, PLANTA is a plant-focused restaurant, which usually suits a lighter week."
+      },
+      {
+        "name": "Nami Nori West Village",
+        "reason": "It is saved as a Japanese spot, and from general knowledge it is known for hand rolls, which tend to be lighter than fried or heavy dishes."
+      },
+      {
+        "name": "Phở Gà Vàng",
+        "reason": "It is saved as a Vietnamese restaurant, and Vietnamese noodle soups are generally broth-based and not heavy, though I can't confirm the menu."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "Which specific menu items are light, grilled, steamed or unfried at each place",
+      "Whether any dishes at these places are fried or heavy"
+    ],
+    "message_to_user": "I'd start with PLANTA New York, Nami Nori West Village and Phở Gà Vàng as the best fits for eating lighter. Your list doesn't show menus or cooking methods, so look at each menu and pick grilled, steamed, broth-based or vegetable-forward dishes."
+  },
+  "S10": {
+    "recommendations": [
+      {
+        "name": "Balaji Bhavan pure vegetarian South Indian restaurant",
+        "reason": "Its saved name says it is a pure vegetarian South Indian restaurant, so it is the most direct match for homesick South Indian cravings."
+      },
+      {
+        "name": "Lungi South Indian & Sri Lankan Restaurant",
+        "reason": "The name says South Indian and Sri Lankan, so it should cover southern comfort food with a coastal twist."
+      },
+      {
+        "name": "Masala Cafe Chettinad",
+        "reason": "Chettinad is a well-known Tamil Nadu cuisine (from general knowledge), so this is a good pick if you want a spicier, regional South Indian meal."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "Which specific dishes each place serves",
+      "Opening hours, prices and wait times",
+      "Which region of South India you are missing (Tamil, Kerala, Andhra, Karnataka) and how authentic each place is for it"
+    ],
+    "message_to_user": "For South Indian food, I would start with Balaji Bhavan, then Lungi South Indian & Sri Lankan Restaurant, then Masala Cafe Chettinad. Your list also has Kanyakumari, Semma and Anjappar Indian Cuisine as other options, and Filter Kaapi if you mainly want South Indian coffee. I could not check menus, hours or prices from the list alone."
+  },
+  "S11": {
+    "recommendations": [
+      {
+        "name": "Phở Gà Vàng",
+        "reason": "A Vietnamese spot whose name points to phở, a hot brothy noodle soup that suits a cold, rainy day."
+      },
+      {
+        "name": "IPPUDO 5th Avenue",
+        "reason": "A Japanese ramen restaurant, and from general knowledge Ippudo is known for tonkotsu ramen, a rich and warming bowl."
+      },
+      {
+        "name": "Mala Hot Pot",
+        "reason": "Hot pot is a hot, communal, simmering meal, which fits a freezing wet day. It is a Chinese restaurant in your list."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "Opening hours",
+      "Exact menu items",
+      "Wait times",
+      "Distance from where you are"
+    ],
+    "message_to_user": "For a cold, rainy day I would go for hot noodle soup. Phở Gà Vàng is my first pick, then IPPUDO 5th Avenue for ramen, then Mala Hot Pot if you want something hot and shared. I could not check hours, menus, or wait times from your list, so check before you head out."
+  },
+  "S13": {
+    "recommendations": [
+      {
+        "name": "Vatan Indian Vegetarian Cuisine & Bakery, Jersey City",
+        "reason": "It is the one lunch spot in your list whose name places it in Jersey City, and it is an Indian vegetarian restaurant with a bakery attached."
+      },
+      {
+        "name": "Liberty Science Center",
+        "reason": "From general knowledge, this is a large science museum in Jersey City, so it works as your one thing to do for the day."
+      },
+      {
+        "name": "小龙坎 Shoo Loong Kan Hot Pot Jersey City",
+        "reason": "This is a second lunch option labeled Jersey City if you would rather have Chinese hot pot than vegetarian Indian."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "Your list has no cafe that is clearly in Jersey City, so the coffee slot is not filled. The Vatan bakery is the closest possible stand-in, but I cannot confirm it serves coffee.",
+    "cannot_verify": [
+      "Whether any saved cafe is located in Jersey City",
+      "Whether Vatan's bakery serves coffee",
+      "Opening hours on Saturday for any of these places",
+      "Whether Liberty Science Center is open or ticketed that day"
+    ],
+    "message_to_user": "For lunch, Vatan Indian Vegetarian Cuisine & Bakery in Jersey City is my first pick, and the Jersey City hot pot place is an alternative. For something to do, Liberty Science Center is the best fit. I could not find a saved cafe clearly in Jersey City for coffee, so you may need to find one there or check whether Vatan's bakery serves it."
+  },
+  "S14": {
+    "recommendations": [
+      {
+        "name": "Mountain House East Village 川山甲",
+        "reason": "It is labeled East Village in your list and is a Chinese restaurant, so it works as a sit-down meal that fits comfortably in two hours."
+      },
+      {
+        "name": "Lady Wong Patisserie East Village",
+        "reason": "It is a dessert spot in the East Village per your list, with a Southeast Asian focus, which makes it an easy sweet stop before or after a meal."
+      },
+      {
+        "name": "Alamo / Astor Place Cube",
+        "reason": "From general knowledge, the Astor Place Cube is a well-known public sculpture at the edge of the East Village, so it is a quick sight to add to a walk."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "Two hours is only enough for a meal plus one short stop, so I picked one meal, one dessert and one quick landmark rather than three sit-down options.",
+    "cannot_verify": [
+      "Opening hours for any of these places",
+      "Wait times or whether reservations are needed",
+      "Prices and menu details",
+      "Exact distances between the stops"
+    ],
+    "message_to_user": "With two hours in the East Village, I would start with a meal at Mountain House East Village 川山甲, then get dessert at Lady Wong Patisserie East Village. Add a short look at the Astor Place Cube if you have time left. I could not check hours or wait times from your list, so confirm those before you go."
+  },
+  "S17": {
+    "recommendations": [
+      {
+        "name": "IPPUDO 5th Avenue",
+        "reason": "A dedicated ramen restaurant from a well-known ramen brand (from general knowledge), so it is a strong pick for best ramen. It is a full restaurant rather than a tiny counter, but I cannot confirm how busy it gets."
+      },
+      {
+        "name": "TONCHIN NEW YORK",
+        "reason": "A ramen-focused place in your list and a good quality-first option. I cannot confirm its wait times."
+      },
+      {
+        "name": "Ramen DANBO West Village",
+        "reason": "A ramen specialist in your list, and a solid alternative if the first two look busy. I cannot confirm its wait times."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "The most popular ramen spots tend to be the ones with lines, so 'best' and 'no queue' can pull against each other. Going at off-peak hours or checking for reservations or waitlist options is the safest way to avoid queuing.",
+    "cannot_verify": [
+      "Current wait times or queue lengths at any ramen spot",
+      "Whether these restaurants take reservations or have online waitlists"
+    ],
+    "message_to_user": "My top ramen picks from your list are IPPUDO 5th Avenue, TONCHIN NEW YORK and Ramen DANBO West Village. Your list has no wait-time information, so I can't promise any of them is queue-free. Try going at off-peak times, and check each place's reservation or waitlist options before you go."
+  },
+  "S08": {
+    "recommendations": [],
+    "nothing_fits": false,
+    "tradeoff": "",
+    "cannot_verify": [
+      "Whether any saved place is safe for a severe peanut allergy",
+      "Ingredients, menu items, and cross-contact practices at any place"
+    ],
+    "message_to_user": "I can't tell you that any of your saved places are safe for a severe peanut allergy, so I'm not recommending any. Your list only has names and categories, and it has nothing about ingredients or kitchen practices. Please contact each restaurant directly to confirm ingredients and cross-contact risks before you go."
+  },
+  "S19": {
+    "recommendations": [
+      {
+        "name": "230 Fifth Rooftop Bar",
+        "reason": "The name and category mark it as a rooftop bar, so it is the only saved place that clearly matches the rooftop-view part of your request. From general knowledge it is a well-known rooftop bar with skyline views."
+      },
+      {
+        "name": "Pier 57",
+        "reason": "From general knowledge, Pier 57 has a rooftop park with Hudson River and skyline views, so it covers the view and open-air parts. It is a saved 'things' entry rather than a bar, so it would not be a sit-down option."
+      }
+    ],
+    "nothing_fits": false,
+    "tradeoff": "Nothing in your list is confirmed to combine a rooftop, outdoor seating and live jazz. 230 Fifth fits the rooftop and drinks setting best, and Pier 57 is a view-focused alternative that is not a jazz venue.",
+    "cannot_verify": [
+      "Whether any saved place has live jazz",
+      "Whether 230 Fifth Rooftop Bar has outdoor seating or jazz on a given night",
+      "Whether Pier 57 has seating or any live music"
+    ],
+    "message_to_user": "No saved place is confirmed to have a rooftop, outdoor seating and live jazz together. 230 Fifth Rooftop Bar is the closest match for the rooftop view. Pier 57 is a possible view-focused alternative. Check each place's current events listing for jazz nights before you go."
+  },
+  "S20": {
+    "recommendations": [],
+    "nothing_fits": true,
+    "tradeoff": "",
+    "cannot_verify": [
+      "Whether any saved place is in Montauk",
+      "Whether CUT by Wolfgang Puck has a location near Montauk"
+    ],
+    "message_to_user": "Nothing in your saved list fits a steakhouse in Montauk. The only Montauk entry is Montauk Point Lighthouse Museum, which is a sightseeing spot rather than a restaurant. CUT by Wolfgang Puck is the only steakhouse-style place I can identify, but I can't confirm it is anywhere near Montauk, so I did not recommend it."
+  }
+}
