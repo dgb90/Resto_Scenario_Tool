@@ -55,7 +55,7 @@ Metrics: **hit@3** (a good pick in the top 3), **great@1** (best pick first), **
 Run the holdout scenarios once with the final prompts (`--split holdout`). Report those numbers separately from the tune numbers. I have not done this step yet.
 
 ## 10. Publish
-1. Create a GitHub repo (here, `Resto_Scenario_Map`) and upload this folder. If your browser's upload page will not take folders, drag the *files* in each folder, or use GitHub Desktop.
+1. Create a GitHub repo (here, `Resto_Scenario_Tool`) and upload this folder. If your browser's upload page will not take folders, drag the *files* in each folder, or use GitHub Desktop.
 2. In the repo go to **Settings → Pages**, set the source to the `main` branch and the `/docs` folder, and save.
 3. After a minute or two the site is at `https://<your-username>.github.io/<repo-name>/`.
 
